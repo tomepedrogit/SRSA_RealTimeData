@@ -1,0 +1,258 @@
+{
+    "M1": {
+        "code": "A23X",
+        "units": {
+            "rpm": "rpm",
+            "oil_pressure": "psi",
+            "coolant_temperature": "\u00b0C",
+            "battery_potential": "V",
+            "consumption": "l/h"
+        },
+        "limits": {
+            "rpm": [
+                800,
+                3000
+            ],
+            "oil_pressure": [
+                1.5,
+                8.0
+            ],
+            "coolant_temperature": [
+                70.0,
+                130.0
+            ],
+            "battery_potential": [
+                10.0,
+                14.0
+            ],
+            "consumption": [
+                1.0,
+                50.0
+            ]
+        }
+    },
+    "M2": {
+        "code": "B47Y",
+        "units": {
+            "rpm": "rpm",
+            "oil_pressure": "bar",
+            "coolant_temperature": "\u00b0C",
+            "battery_potential": "V",
+            "consumption": "gal/h"
+        },
+        "limits": {
+            "rpm": [
+                800,
+                3000
+            ],
+            "oil_pressure": [
+                1.5,
+                8.0
+            ],
+            "coolant_temperature": [
+                70.0,
+                130.0
+            ],
+            "battery_potential": [
+                10.0,
+                14.0
+            ],
+            "consumption": [
+                1.0,
+                50.0
+            ]
+        }
+    },
+    "M3": {
+        "code": "C89Z",
+        "units": {
+            "rpm": "rpm",
+            "oil_pressure": "psi",
+            "coolant_temperature": "\u00b0C",
+            "battery_potential": "V",
+            "consumption": "gal/h"
+        },
+        "limits": {
+            "rpm": [
+                800,
+                3000
+            ],
+            "oil_pressure": [
+                1.5,
+                8.0
+            ],
+            "coolant_temperature": [
+                70.0,
+                130.0
+            ],
+            "battery_potential": [
+                10.0,
+                14.0
+            ],
+            "consumption": [
+                1.0,
+                50.0
+            ]
+        }
+    },
+    "M4": {
+        "code": "D56W",
+        "units": {
+            "rpm": "rpm",
+            "oil_pressure": "bar",
+            "coolant_temperature": "\u00b0C",
+            "battery_potential": "V",
+            "consumption": "l/h"
+        },
+        "limits": {
+            "rpm": [
+                800,
+                3000
+            ],
+            "oil_pressure": [
+                1.5,
+                8.0
+            ],
+            "coolant_temperature": [
+                70.0,
+                130.0
+            ],
+            "battery_potential": [
+                10.0,
+                14.0
+            ],
+            "consumption": [
+                1.0,
+                50.0
+            ]
+        }
+    },
+    "M5": {
+        "code": "E34V",
+        "units": {
+            "rpm": "rpm",
+            "oil_pressure": "psi",
+            "coolant_temperature": "\u00b0F",
+            "battery_potential": "V",
+            "consumption": "gal/h"
+        },
+        "limits": {
+            "rpm": [
+                800,
+                3000
+            ],
+            "oil_pressure": [
+                1.5,
+                8.0
+            ],
+            "coolant_temperature": [
+                158.0,
+                266.0
+            ],
+            "battery_potential": [
+                10.0,
+                14.0
+            ],
+            "consumption": [
+                1.0,
+                50.0
+            ]
+        }
+    },
+    "M6": {
+        "code": "F78T",
+        "units": {
+            "rpm": "rpm",
+            "oil_pressure": "bar",
+            "coolant_temperature": "\u00b0F",
+            "battery_potential": "V",
+            "consumption": "l/h"
+        },
+        "limits": {
+            "rpm": [
+                800,
+                3000
+            ],
+            "oil_pressure": [
+                1.5,
+                8.0
+            ],
+            "coolant_temperature": [
+                158.0,
+                266.0
+            ],
+            "battery_potential": [
+                10.0,
+                14.0
+            ],
+            "consumption": [
+                1.0,
+                50.0
+            ]
+        }
+    },
+    "M7": {
+        "code": "G92Q",
+        "units": {
+            "rpm": "rpm",
+            "oil_pressure": "psi",
+            "coolant_temperature": "\u00b0F",
+            "battery_potential": "V",
+            "consumption": "l/h"
+        },
+        "limits": {
+            "rpm": [
+                800,
+                3000
+            ],
+            "oil_pressure": [
+                1.5,
+                8.0
+            ],
+            "coolant_temperature": [
+                158.0,
+                266.0
+            ],
+            "battery_potential": [
+                10.0,
+                14.0
+            ],
+            "consumption": [
+                1.0,
+                50.0
+            ]
+        }
+    },
+    "M8": {
+        "code": "H65P",
+        "units": {
+            "rpm": "rpm",
+            "oil_pressure": "bar",
+            "coolant_temperature": "\u00b0F",
+            "battery_potential": "mV",
+            "consumption": "gal/h"
+        },
+        "limits": {
+            "rpm": [
+                800,
+                3000
+            ],
+            "oil_pressure": [
+                1.5,
+                8.0
+            ],
+            "coolant_temperature": [
+                158.0,
+                266.0
+            ],
+            "battery_potential": [
+                10.0,
+                14.0
+            ],
+            "consumption": [
+                1.0,
+                50.0
+            ]
+        }
+    }
+}
